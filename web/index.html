@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>安康床位轮候 · 公办养老院床位轮候工具</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+            <path d="M3 18h18"/>
+            <path d="M7 18v-4h4v4"/>
+            <path d="M13 18v-6h4v6"/>
+          </svg>
+        </div>
+        <div>
+          <h1>安康床位轮候</h1>
+          <p>公办养老院 · 床位轮候与公平分配工具</p>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-route="dashboard">总览</a>
+        <a href="#/queue" data-route="queue">轮候名单</a>
+        <a href="#/beds" data-route="beds">床位分配</a>
+        <a href="#/chains" data-route="chains">让位链</a>
+        <a href="#/audit" data-route="audit">审计日志</a>
+        <a href="#/policy" data-route="policy">院方策略</a>
+      </nav>
+      <div class="topbar-right">
+        <span class="clock" id="clock">--:--</span>
+        <button class="btn btn-ghost btn-sm" data-act="open-rules">规则口径</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="view"><!-- 视图由 app.js 渲染 --></main>
+
+  <footer class="footer">
+    <span>所有匹配、跳过、让位与病故处理均留审计记录，可逐位向家属说明。</span>
+    <span class="footer-sep">·</span>
+    <span>Go + JavaScript · 数据保存在服务器 <code>data/bedqueue.json</code></span>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

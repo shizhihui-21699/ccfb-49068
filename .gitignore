@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 本项目运行时数据与构建产物
+/data/
+/bedqueue
+*.tmp
